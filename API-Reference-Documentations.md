@@ -1,5 +1,11 @@
 # 1. Auth
-Basic Authentication (username and password in request headers)
+
+- Basic Authentication is used for both employee and admin routes.
+- Admin routes are protected with an additional AdminPrivilegeMiddleware.
+- Passwords are stored hashed (bcrypt).
+- API tokens and sessions can be extended in future with JWT for stateless auth.
+- Auth Format (Header): `Authorization: Basic base64(username:password)`
+
 
 # 2. Employee Endpoints
 All endpoints under /private/employee use Basic Auth.
