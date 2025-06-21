@@ -61,3 +61,7 @@ Take-Home Pay = Paid Salary + Overtime Pay + Total Reimbursement
 - [Admin] → Define Payroll Period → Run Payroll (Locks Data)
 - [Admin] → Calculates Take-Home Pay → Generates Payslip
 - [Employee/Admin] → View Payslip
+
+# Audit logs
+
+- Any modified actions on DB, will creating logs on table audit_logs
