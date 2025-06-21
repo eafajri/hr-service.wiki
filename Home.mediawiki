@@ -1,3 +1,0 @@
-The system ensures fairness and automation in payroll processing and enables employees to transparently track their monthly earnings. Main features:
-Allow employees to submit attendance, overtime, and reimbursement requests securely and reliably.
-Enable admins to generate accurate payslips for all employees based on locked attendance and claims.
