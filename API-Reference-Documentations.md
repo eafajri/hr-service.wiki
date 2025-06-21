@@ -1,10 +1,10 @@
 # 1. Auth
 Basic Authentication (username and password in request headers)
 
-## 2. Employee Endpoints
+# 2. Employee Endpoints
 All endpoints under /private/employee use Basic Auth.
 
-### 2.1 Submit Attendance
+## 2.1 Submit Attendance
 `POST /private/employee/attendance/submit`
 
 Description: 
@@ -20,7 +20,7 @@ Request Body:
 }
 ```
 
-### 2.2 Submit Overtime
+## 2.2 Submit Overtime
 `POST /private/employee/overtime/submit`
 
 Description: 
@@ -35,7 +35,7 @@ Request Body:
 }
 ```
 
-### 2.3 Submit Reimbursement
+## 2.3 Submit Reimbursement
 
 `POST /private/employee/reimbursement/submit`
 
@@ -52,7 +52,7 @@ Request Body
 }
 ```
 
-### 2.4 Get Employee Payslip
+## 2.4 Get Employee Payslip
 
 `GET /private/employee/payslips/:period_id`
 
@@ -80,11 +80,11 @@ Response:
 }
 ```
 
-## 3. Admin Endpoints
+# 3. Admin Endpoints
 
 All endpoints under /private/admin require Basic Auth and Admin Privileges.
 
-### 3.1 Run Payroll
+## 3.1 Run Payroll
 
 `POST /private/admin/generate-payroll/:period_id`
 
@@ -100,7 +100,7 @@ Request Example:
 Request Body (ignored):  
 - Can be empty or omitted.
 
-### 3.2 Get All Payslips Summary
+## 3.2 Get All Payslips Summary
 
 `GET /private/admin/payslips/:period_id`
 
@@ -124,7 +124,7 @@ Response:
 }
 ```
 
-### 3.3 Get Specific Employee Payslip
+## 3.3 Get Specific Employee Payslip
 
 `GET /private/admin/payslips/:period_id/:user_id`
 
