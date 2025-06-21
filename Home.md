@@ -4,23 +4,23 @@ Enable admins to generate accurate payslips for all employees based on locked at
 
 # 1. Key Business Rules
 
-## 1. Attendance
+1. Attendance
 
 - Only one entry per weekday is allowed.
 - No entries allowed on weekends.
 - Late or early check-in rules are ignored.
 
-## 2. Overtime
+2. Overtime
 
 - Maximum of 3 hours per day.
 - Can be logged for weekends.
 - Cannot be future-dated.
 
-## 3. Reimbursement
+3. Reimbursement
 - Must include both amount and description.
 - Will be included only if submitted before payroll is run.
 
-## 4. Payroll
+4. Payroll
 
 - Can only be triggered once per payroll period.
 - Once payroll is generated, all related data is frozen.
