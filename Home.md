@@ -2,7 +2,7 @@ The system ensures fairness and automation in payroll processing and enables emp
 Allow employees to submit attendance, overtime, and reimbursement requests securely and reliably.
 Enable admins to generate accurate payslips for all employees based on locked attendance and claims.
 
-# Key Business Rules
+# 1. Key Business Rules
 
 ## 1. Attendance
 
@@ -25,7 +25,7 @@ Enable admins to generate accurate payslips for all employees based on locked at
 - Can only be triggered once per payroll period.
 - Once payroll is generated, all related data is frozen.
 
-# System Roles
+# 2. System Roles
 
 1. Employee
 
@@ -41,7 +41,7 @@ Enable admins to generate accurate payslips for all employees based on locked at
 - Views all employee payslip summaries.
 
 
-# Payroll Calculation Rules
+# 3. Payroll Calculation Rules
 
 <img width="692" alt="image" src="https://github.com/user-attachments/assets/d905c340-8be9-470c-8f29-e80af30ebc4a" />
 
@@ -55,13 +55,13 @@ Total Reimbursement = Sum of all reimbursement amounts
 Take-Home Pay = Paid Salary + Overtime Pay + Total Reimbursement
 ```
 
-# Data Flow
+# 4. Data Flow
 
 - [Employee] → Submit Attendance/Ontime/Reimbursement → [Database]
 - [Admin] → Define Payroll Period → Run Payroll (Locks Data)
 - [Admin] → Calculates Take-Home Pay → Generates Payslip
 - [Employee/Admin] → View Payslip
 
-# Audit logs
+# 5. Audit logs
 
 - Any modified actions on DB, will creating logs on table audit_logs
