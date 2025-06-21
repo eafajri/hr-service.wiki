@@ -135,3 +135,10 @@ Example:
 - `GET /private/admin/payslips/23/1`
 Response: 
 - (Same as employee payslip response)
+
+4. Postman collections
+
+Download, and try it!.
+
+[hris_system.postman_collection.json](https://github.com/user-attachments/files/20846385/hris_system.postman_collection.json)
+
